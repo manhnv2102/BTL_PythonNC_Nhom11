@@ -1,0 +1,7 @@
+--- Các thư viện cần cài ---
+mysql-connector-python
+Pillow
+tkcalendar
+pandas
+openpyxl
+fpdf
